@@ -52,7 +52,45 @@ body {
   gap: 12px;
   flex-wrap: wrap;
 }
+.trainees-section {
+    text-align: center;
+    padding: 35px 20px;
+    margin: 30px auto;
+    max-width: 900px;
+    background: #fff8f0;
+    border-radius: 15px;
+}
 
+.trainees-section h2 {
+    color: #8b4513;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.trainees-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.trainee {
+    background: #ffffff;
+    color: #633b25;
+    padding: 15px 25px;
+    border: 1px solid #e8c9a8;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    min-width: 130px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.trainee:hover {
+    background: #8b4513;
+    color: white;
+    transition: 0.3s;
+}
 .top-banner span.badge {
   background: var(--accent-caramel);
   color: #fff;
