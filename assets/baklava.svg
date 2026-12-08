@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+      <rect width="320" height="200" fill="#FAF0DC"/>
+      <ellipse cx="160" cy="160" rx="108" ry="17" fill="#D4B483"/>
+      <!-- Diamond Baklava Pieces -->
+      <g transform="translate(85,78)">
+        <polygon points="40,0 80,25 40,50 0,25" fill="#E6A13C" stroke="#9C6615" stroke-width="2"/>
+        <polygon points="0,25 40,50 40,70 0,45" fill="#B87314"/>
+        <polygon points="80,25 40,50 40,70 80,45" fill="#9C5D0C"/>
+        <circle cx="40" cy="24" r="8" fill="#558B2F"/>
+      </g>
+      <g transform="translate(155,86)">
+        <polygon points="40,0 80,25 40,50 0,25" fill="#F0B14B" stroke="#9C6615" stroke-width="2"/>
+        <polygon points="0,25 40,50 40,70 0,45" fill="#B87314"/>
+        <polygon points="80,25 40,50 40,70 80,45" fill="#9C5D0C"/>
+        <circle cx="40" cy="24" r="8" fill="#689F38"/>
+      </g>
+    </svg>

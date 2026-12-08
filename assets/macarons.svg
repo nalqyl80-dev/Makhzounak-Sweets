@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+      <rect width="320" height="200" fill="#F9EFF6"/>
+      <!-- Pink Macaron -->
+      <rect x="75" y="95" width="75" height="16" rx="8" fill="#F472B6"/>
+      <rect x="78" y="111" width="69" height="8" rx="4" fill="#FDF2F8"/>
+      <rect x="75" y="119" width="75" height="16" rx="8" fill="#EC4899"/>
+      <!-- Pistachio Macaron -->
+      <rect x="170" y="85" width="75" height="16" rx="8" fill="#84CC16"/>
+      <rect x="173" y="101" width="69" height="8" rx="4" fill="#ECFCCB"/>
+      <rect x="170" y="109" width="75" height="16" rx="8" fill="#65A30D"/>
+    </svg>

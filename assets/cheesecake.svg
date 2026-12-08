@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+      <rect width="320" height="200" fill="#FCEEF3"/>
+      <ellipse cx="160" cy="160" rx="100" ry="16" fill="#E5C5D0"/>
+      <ellipse cx="160" cy="156" rx="92" ry="14" fill="#FFFFFF"/>
+      <!-- Slice of Cheesecake -->
+      <polygon points="90,145 230,145 230,133 90,133" fill="#C68B59"/>
+      <polygon points="90,133 230,133 230,90 90,108" fill="#FFF9F2"/>
+      <polygon points="90,108 230,90 200,72 90,96" fill="#BE185D"/>
+      <circle cx="145" cy="84" r="9" fill="#831843"/>
+      <circle cx="164" cy="80" r="10" fill="#9D174D"/>
+      <circle cx="155" cy="72" r="7" fill="#DB2777"/>
+    </svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+      <rect width="320" height="200" fill="#F3E7DC"/>
+      <ellipse cx="160" cy="162" rx="105" ry="16" fill="#D6C2B2"/>
+      <!-- Bottom Brownie -->
+      <polygon points="85,130 220,130 235,152 75,152" fill="#3B1E10"/>
+      <polygon points="85,112 220,112 220,130 85,130" fill="#542B17"/>
+      <!-- Top Stacked Brownie -->
+      <polygon points="105,82 215,82 225,102 95,102" fill="#4A2511"/>
+      <polygon points="105,68 215,68 215,82 105,82" fill="#6B371D"/>
+      <!-- Caramel Drizzle -->
+      <path d="M100,72 Q120,90 140,72 T180,72 T218,75" stroke="#E09F3E" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M85,115 Q115,132 145,115 T205,115" stroke="#E09F3E" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </svg>

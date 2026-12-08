@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+      <defs>
+        <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FDF3E7"/><stop offset="100%" stop-color="#F2D7B6"/></linearGradient>
+        <linearGradient id="goldK" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#D97706"/><stop offset="50%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/></linearGradient>
+      </defs>
+      <rect width="320" height="200" fill="url(#bg2)"/>
+      <ellipse cx="160" cy="158" rx="112" ry="20" fill="#B08968"/>
+      <ellipse cx="160" cy="153" rx="104" ry="17" fill="#FFFDF9"/>
+      <path d="M75,142 L245,142 L235,105 L85,105 Z" fill="url(#goldK)"/>
+      <rect x="82" y="122" width="156" height="9" rx="4" fill="#FFF8E7"/>
+      <ellipse cx="160" cy="105" rx="75" ry="14" fill="#FBBF24"/>
+      <!-- Pistachio crumbs -->
+      <circle cx="140" cy="103" r="4" fill="#4D7C0F"/><circle cx="155" cy="100" r="5" fill="#65A30D"/>
+      <circle cx="168" cy="104" r="4" fill="#3F6212"/><circle cx="180" cy="101" r="4" fill="#65A30D"/>
+      <circle cx="148" cy="107" r="3" fill="#84CC16"/><circle cx="162" cy="107" r="4" fill="#4D7C0F"/>
+    </svg>
