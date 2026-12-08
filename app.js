@@ -130,7 +130,8 @@ const DEFAULT_PRODUCTS = [
 
 let products = JSON.parse(localStorage.getItem("makhzonak_products_v2")) || JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
 let salesStats = JSON.parse(localStorage.getItem("makhzonak_sales_v2")) || { totalRevenue: 1420, ordersCount: 16 };
-let ownerPhone = localStorage.getItem("makhzonak_owner_phone") || "966500000000";
+// رقم واتساب ثابت لمالك المتجر؛ لا يُطلب من المستخدم إدخاله أو تعديله.
+const OWNER_PHONE = "966594635773";
 let cart = [];
 let activePromo = null;
 let selectedCategoryFilter = "الكل";
@@ -150,10 +151,11 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 function syncOwnerPhoneDisplays() {
-  const inputEl = document.getElementById("owner-phone");
+  const dashboardEl = document.getElementById("owner-phone-display");
   const footerEl = document.getElementById("footer-owner-phone");
-  if (inputEl) inputEl.value = ownerPhone;
-  if (footerEl) footerEl.textContent = ownerPhone;
+  const formattedPhone = "+966 59 463 5773";
+  if (dashboardEl) dashboardEl.textContent = formattedPhone;
+  if (footerEl) footerEl.textContent = formattedPhone;
 }
 
 function saveState() {
@@ -179,17 +181,6 @@ function switchTab(tabId) {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
-// الانتقال السريع لحقل تعديل رقم المالك
-function goToOwnerPhoneInput() {
-  switchTab("dashboard-view");
-  setTimeout(() => {
-    const input = document.getElementById("owner-phone");
-    if (input) {
-      input.focus();
-      input.select();
-    }
-  }, 200);
-}
 
 // اختيار قسم من الفوتر
 function selectCategoryFromFooter(catName) {
@@ -632,6 +623,7 @@ function renderInvoiceModal(inv) {
       <div>
         <h3 style="color:var(--primary-choco); font-size:1.25rem;">🍰 متجر مخزونك للحلويات الذكي</h3>
         <p style="font-size:0.82rem; color:var(--text-muted);">المملكة العربية السعودية | العملة: الريال السعودي (SAR)</p>
+        <p style="font-size:0.82rem; color:var(--text-muted);">واتساب إدارة المشتريات: <span dir="ltr">+966 59 463 5773</span></p>
       </div>
       <div style="text-align:left;">
         <div style="font-weight:800; color:var(--primary-choco);">رقم الفاتورة: ${inv.invoiceNumber}</div>
@@ -681,19 +673,6 @@ function closeInvoiceModal() {
   document.getElementById("invoice-modal").classList.remove("open");
 }
 
-// حفظ رقم مالك المتجر
-function saveOwnerPhone() {
-  const input = document.getElementById("owner-phone").value.trim();
-  const normalized = input.replace(/[^0-9]/g, "");
-  if (!/^\d{10,15}$/.test(normalized)) {
-    showToast("أدخل رقم واتساب بصيغة دولية، من 10 إلى 15 رقماً دون + أو مسافات.", true);
-    return;
-  }
-  ownerPhone = normalized;
-  localStorage.setItem("makhzonak_owner_phone", ownerPhone);
-  syncOwnerPhoneDisplays();
-  showToast(`📱 تم حفظ رقم واتساب مالك المتجر (${ownerPhone}) بنجاح.`);
-}
 
 // فتح واتساب مالك المتجر مباشرة (مع ملخص حالة المخزون تلقائياً)
 function openOwnerWhatsAppDirect() {
@@ -705,7 +684,7 @@ function openOwnerWhatsAppDirect() {
   } else {
     text += `جميع أصناف الحلويات في المتجر متوفرة حالياً بكميات آمنة ✅.`;
   }
-  window.open(`https://wa.me/${ownerPhone}?text=${encodeURIComponent(text.replace(/%0A/g, "\\n"))}`, "_blank", "noopener");
+  window.open(`https://wa.me/${OWNER_PHONE}?text=${encodeURIComponent(text.replace(/%0A/g, "\\n"))}`, "_blank", "noopener");
 }
 
 // إرسال تنبيه واتساب لمنتج واحد
@@ -719,7 +698,7 @@ function sendSingleProductWhatsApp(id) {
     `الكمية المتوفرة حالياً: *${p.stock}* (الحد الأدنى: ${p.minStock})%0A` +
     `توصية الذكاء الاصطناعي: ${ai.predictionText}`;
 
-  window.open(`https://wa.me/${ownerPhone}?text=${encodeURIComponent(text.replace(/%0A/g, "\\n"))}`, "_blank", "noopener");
+  window.open(`https://wa.me/${OWNER_PHONE}?text=${encodeURIComponent(text.replace(/%0A/g, "\\n"))}`, "_blank", "noopener");
 }
 
 // إرسال تقرير شامل بالنواقص لواتساب المالك
@@ -739,7 +718,7 @@ function sendWhatsAppSummary() {
     `رصد نظام الذكاء الاصطناعي (${lowItems.length}) منتجات تحتاج إعادة طلب:%0A%0A` +
     lines + `%0A%0A_بخطوة ذكية.. مخزونك دائماً تحت السيطرة_`;
 
-  window.open(`https://wa.me/${ownerPhone}?text=${encodeURIComponent(message.replace(/%0A/g, "\\n"))}`, "_blank", "noopener");
+  window.open(`https://wa.me/${OWNER_PHONE}?text=${encodeURIComponent(message.replace(/%0A/g, "\\n"))}`, "_blank", "noopener");
 }
 
 // محاكاة مبيعات يوم كامل لاختبار تنبيهات الذكاء الاصطناعي
